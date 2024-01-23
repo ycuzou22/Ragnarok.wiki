@@ -1,4 +1,4 @@
-### How to Play - Classic Arrow Keys Movement
+# How to Play - Classic Arrow Keys Movement
 Welcome to the How to Play guide for our classic game! Here, you'll find the basic instructions on how to control your character and enjoy the game.
 
 ## Controls:
@@ -24,7 +24,7 @@ Complete Levels:
 Reach the end of each level to progress through the game.
 
 ## Common Issues:
-# Jump Timing:
+### Jump Timing:
 
 Timing is crucial for successful jumps. Press the jump key at the right moment to clear obstacles.
 Explore the Controls:
