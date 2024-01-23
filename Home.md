@@ -2,7 +2,7 @@
 Welcome to the How to Play guide for our classic game! Here, you'll find the basic instructions on how to control your character and enjoy the game.
 
 ## Controls:
-Arrow Keys (Up, Down, Left, Right):
+### Arrow Keys (Up, Down, Left, Right):
 
 Use the arrow keys to move your character in the respective directions.
 Press the 'Up' arrow key to jump.
@@ -12,7 +12,7 @@ Spacebar:
 Press the spacebar to make your character jump.
 
 ## Gameplay Tips:
-Avoid Obstacles:
+### Avoid Obstacles:
 
 Navigate through the game environment using the arrow keys.
 Jump over obstacles by pressing the 'Up' arrow key or the spacebar.
